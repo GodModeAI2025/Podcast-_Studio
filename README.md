@@ -74,3 +74,7 @@ Siehe `docs/ACCEPTANCE.md`. Kurz: Loop-1- bis Loop-5-Funktionen sind implementie
 plattformunabhängigen Teile sind getestet. Der Apple-spezifische Teil (StudioServices, App) wurde
 ohne Xcode geschrieben und muss beim ersten Build auf einem Mac verifiziert werden. Die
 Abnahmen mit echten Geräten (Mobilfunk, AirPods, Push) stehen aus.
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Quellcode gilt die [MIT-Lizenz](LICENSE). Für LAME gelten die [mitgelieferten Bedingungen](Packages/PodStudioKit/Sources/CLAME/COPYING.LGPL). Die Rechte an Aufnahmen bleiben unberührt.
